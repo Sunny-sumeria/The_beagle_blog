@@ -1,0 +1,54 @@
+body {
+            font-family: Arial, sans-serif;
+            max-width: 600px;
+            margin: 20px auto;
+            padding: 20px;
+            color: #333;
+            line-height: 1.4;
+        }
+
+        /* Top Box Section */
+        .blog-intro {
+            border: 1px solid #777;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1, h2 {
+            margin-top: 0;
+            text-decoration: underline;
+            font-size: 24px;
+        }
+
+        .blog-intro p {
+            margin-bottom: 15px;
+        }
+
+        .read-more, .more-images {
+            color: #000;
+            text-decoration: underline;
+            font-size: 0.9em;
+            cursor: pointer;
+        }
+
+        /* Image Section */
+        .image-section {
+            margin-bottom: 30px;
+        }
+
+        .dog-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        /* Trivia Section */
+        .trivia-list {
+            list-style-type: decimal;
+            padding-left: 20px;
+        }
+
+        .trivia-list li {
+            margin-bottom: 8px;
+        }
